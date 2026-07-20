@@ -1,8 +1,18 @@
 import React from 'react'
 
-function AboutPage(){
+import Hero from "./Hero";
+import Team from "./Team";
+
+import Navber from "../Navbar";
+import Footer from "../Footer";
+
+
+function PricingPage(){
     return ( 
-    <div>AboutPage</div> 
+    <>
+    <Hero/>
+    <Team/>
+    </> 
 );
 }
-export default AboutPage
+export default PricingPage;

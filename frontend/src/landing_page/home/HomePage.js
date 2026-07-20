@@ -14,14 +14,15 @@ import Navbar from '../Navbar';
 function HomePage() {
     return ( 
     <>
-    <Hero />
-    <Stats />
-    <Education />
+    
+    <Hero /> 
     <Awards />
+    <Stats />
     <Pricing />
+    <Education />
     <OpenAccount />
-    <Footer />
-    <Navbar />
+    
+    
     </>
 );
 }
